@@ -8,6 +8,7 @@
   "license": "Proprietary",
   "private": true,
   "devDependencies": {
+    "@openai/codex": "^0.174.0",
     "@opencode/cli": "^2.4.4",
     "@sentry/cli": "^4.0.1",
     "emoj": "^4.2.0",
