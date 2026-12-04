@@ -63,6 +63,10 @@ alias ct="google-chrome-unstable \
           --disable-search-engine-choice-screen \
           --user-data-dir=`mktemp -d`"
 
+# codex_usage custom script (codex /status)
+alias cu="codex_usage"
+alias gptu="codex_usage"
+
 # Print directories size
 alias dsize="du -sh * | sort -hr"
 
