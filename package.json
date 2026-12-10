@@ -16,7 +16,7 @@
     "eslint-plugin-html": "^8.2.1",
     "eslint-plugin-prettier": "^5.5.7",
     "fuck-you": "^1.3.0",
-    "ghcal": "^2.3.14",
+    "ghcal": "^3.0.0",
     "git-standup": "^2.3.2",
     "git-stats": "^4.0.0",
     "git-stats-importer": "^2.4.15",
