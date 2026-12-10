@@ -9,8 +9,8 @@
   "private": true,
   "devDependencies": {
     "@openai/codex": "^0.174.0",
-    "@opencode/cli": "^2.4.6",
-    "@sentry/cli": "^4.7.0",
+    "@opencode/cli": "^2.5.1",
+    "@sentry/cli": "^4.8.0",
     "emoj": "^4.2.0",
     "eslint": "^10.16.0",
     "eslint-plugin-html": "^8.2.1",
